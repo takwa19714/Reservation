@@ -1,0 +1,148 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* THEMES */
+body.light {
+  --bg: #f5f7fa;
+  --card: rgba(255, 255, 255, 0.65);
+  --text: #111;
+  --accent: #6366f1;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --card: rgba(30, 41, 59, 0.7);
+  --text: #e5e7eb;
+  --accent: #8b5cf6;
+}
+
+/* BASE */
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, var(--bg), #00000010);
+  color: var(--text);
+  min-height: 100vh;
+  transition: all 0.4s ease;
+}
+
+.app {
+  padding: 20px 40px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.4rem;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+.theme-btn {
+  background: var(--card);
+  border: none;
+  font-size: 1.4rem;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  backdrop-filter: blur(20px);
+}
+
+/* LAYOUT */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 30px;
+}
+
+/* CARDS */
+.card {
+  background: var(--card);
+  backdrop-filter: blur(25px);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  animation: fadeIn 0.6s ease;
+}
+
+/* FORM */
+.card h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #9993;
+  padding: 12px;
+  border-radius: 12px;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* BUTTON */
+button {
+  background: var(--accent);
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+/* LIST ITEMS */
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  border-bottom: 1px solid #ffffff20;
+  transition: 0.3s;
+}
+
+.item:hover {
+  background: #ffffff10;
+  border-radius: 12px;
+}
+
+.item p {
+  line-height: 1.6;
+}
+
+/* ACTIONS */
+.item button {
+  margin-left: 8px;
+  padding: 6px 10px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
